@@ -57,7 +57,7 @@ Built with Python and Tkinter. No browser required.
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/yourusername/nz-news-scraper.git
+git clone https://github.com/TheZeekA/nz-news-scraper.git
 cd nz-news-scraper
 ```
 
